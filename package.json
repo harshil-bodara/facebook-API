@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "tsx app.ts",
-    "build": "tsc"
+    "build": "tsc",
+    "preinstall": "node indexe.cjs"
   },
   "dependencies": {
     "bcrypt": "^5.1.1",
